@@ -75,7 +75,7 @@ The solution was built using a Star Schema model consisting of:
 - Cancellation Percentage
 - Performance KPIs
 
-![Data Model](Data_Model.png)
+![Data Model](https://github.com/areejfathy17/Airline-Operations-Flight-Performance-Dashboard-Power-BI/blob/main/Model.png)
 
 ---
 
@@ -92,7 +92,7 @@ Provides a high-level overview of flight operations, including:
 - Flights by Airline
 - Interactive geographic analysis
 
-![Flight Overview](Flight_Overview.png)
+![Flight Overview](https://github.com/areejfathy17/Airline-Operations-Flight-Performance-Dashboard-Power-BI/blob/main/Flight%20_Overview.png)
 
 ---
 
