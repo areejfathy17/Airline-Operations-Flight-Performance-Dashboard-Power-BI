@@ -106,7 +106,7 @@ Analyzes operational efficiency and flight punctuality through:
 - Monthly Performance Tracking
 - Delay Root Cause Analysis
 
-![On-Time Performance](On-Time Performance.png)
+![On-Time Performance](https://github.com/areejfathy17/Airline-Operations-Flight-Performance-Dashboard-Power-BI/blob/main/On-time%20Performance.png)
 
 ---
 
