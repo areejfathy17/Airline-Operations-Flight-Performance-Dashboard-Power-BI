@@ -2,172 +2,124 @@
 
 ![Dashboard Preview](Operations.png)
 
-## 📌 Project Overview
+Developed an interactive Power BI solution to analyze **1.04M+ flight records** across **322 airports** and **14 airlines**. Built a dimensional data model using a **Star Schema** design, performed ETL and data transformation using **Power Query**, and created advanced **DAX measures** to monitor operational performance and flight reliability.
 
-Developed an end-to-end Power BI analytical solution to evaluate airline operational performance across the United States. The project analyzes over **1.04 million flight records** spanning **322 airports** and **14 airlines**, transforming raw operational data into actionable insights through data modeling, DAX calculations, and interactive dashboards.
-
-The solution enables stakeholders to monitor flight performance, identify delay patterns, analyze cancellation trends, and evaluate airline efficiency through dynamic business intelligence reporting.
+The solution provides insights into airline performance, airport activity, delay patterns, cancellation trends, and on-time performance through interactive dashboards and dynamic filtering capabilities.
 
 ---
 
-## 🎯 Business Problem
+## 📊 Key Business Metrics
 
-Flight delays and cancellations create significant operational challenges for airlines, airports, and passengers. Understanding the drivers behind these disruptions is essential for improving scheduling efficiency, operational planning, and customer experience.
+- **1.04M+ Flights Analyzed**
+- **322 Airports**
+- **14 Airlines**
+- **56% On-Time Flights**
+- **40% Delayed Flights**
+- **4% Cancelled Flights**
 
-This project aims to:
+---
 
-- Monitor overall flight operations.
+## 🎯 Business Objectives
+
+- Monitor overall flight operations performance.
 - Analyze delay and cancellation patterns.
-- Evaluate airline performance.
-- Identify major delay contributors.
+- Evaluate airline operational efficiency.
+- Identify high-traffic airports and cities.
+- Track on-time performance KPIs.
 - Support data-driven operational decisions.
 
 ---
 
-## 📊 Dataset Overview
+## 🛠️ Tools & Technologies
 
-The dataset contains detailed flight operation records including:
-
-- Flight Information
-- Airlines
-- Airports
-- Flight Dates
-- Delay Metrics
-- Cancellation Reasons
-
-### Business KPIs
-
-| KPI | Value |
-|------|--------|
-| Total Flights | 1.04M+ |
-| Airports Covered | 322 |
-| Airlines Analyzed | 14 |
-| On-Time Flights | 56% |
-| Delayed Flights | 40% |
-| Cancelled Flights | 4% |
+- **Power BI**
+- **Power Query**
+- **DAX**
+- **Star Schema Data Modeling**
+- **Data Visualization**
+- **KPI Analysis**
 
 ---
 
-## 🧹 Data Preparation (Power Query)
+## 📂 Dataset
 
-Performed comprehensive data preparation and transformation processes including:
+The dataset contains historical U.S. airline operations data including:
 
-- Data Cleaning
-- Data Type Validation
-- Data Transformation
-- Data Quality Checks
-- Feature Engineering
-- Business Rule Implementation
+- Flight schedules
+- Arrival & departure times
+- Delay information
+- Cancellation records
+- Airlines information
+- Airports information
 
 ---
 
-## 🏗️ Data Modeling
+## 🏗️ Data Model
 
-Implemented an optimized **Star Schema Model** to improve analytical performance and scalability.
+The solution was built using a Star Schema model consisting of:
 
 ### Fact Table
-
 - Flights
 
 ### Dimension Tables
-
 - Airlines
 - Airports
 - Date
 - Cancellation Codes
 
 ### DAX Measures
-
-Developed custom measures including:
-
-- Total Flights
-- Delayed Flights
 - On-Time Flights
+- Delayed Flights
 - Cancelled Flights
 - Delay Percentage
 - Cancellation Percentage
-- Airline Performance Metrics
+- Performance KPIs
+
+![Data Model](Data_Model.png)
 
 ---
 
-## 🧩 Data Model
+## 📈 Dashboard Pages
 
-![Data Model](Model.png)
+### Flight Overview
 
-The model was designed following dimensional modeling best practices to support efficient reporting and advanced analytical calculations.
+Provides a high-level overview of flight operations, including:
 
----
-
-## 📈 Dashboard 1: Flight Overview
+- Total Flights
+- Total Airports
+- Total Airlines
+- Flights by City
+- Flights by Airline
+- Interactive geographic analysis
 
 ![Flight Overview](Flight_Overview.png)
 
-### Key Insights
+---
 
-- Flight distribution across U.S. cities.
-- Airline market share analysis.
-- Airport activity monitoring.
-- Overall flight volume tracking.
-- Interactive filtering by airline and city.
+### On-Time Performance Analysis
+
+Analyzes operational efficiency and flight punctuality through:
+
+- On-Time vs Delayed Trends
+- Arrival vs Departure Analysis
+- Delay Category Breakdown
+- Monthly Performance Tracking
+- Delay Root Cause Analysis
+
+![On-Time Performance](On-Time Performance.png)
 
 ---
 
-## ⏱️ Dashboard 2: On-Time Performance
+## 📌 Key Insights
 
-![On-Time Performance](On-time Performance.png)
-
-### Analysis Includes
-
-- Scheduled vs Actual Flight Times.
-- Arrival Delay Analysis.
-- Departure Delay Analysis.
-- Delay Cause Investigation.
-- Monthly Performance Trends.
-- Operational Efficiency Monitoring.
+- Delay rates represent a significant portion of total flights.
+- Certain airlines contribute disproportionately to delays.
+- Weather and operational factors are major cancellation drivers.
+- Flight activity is concentrated around major airport hubs.
+- Performance trends vary significantly across airlines and locations.
 
 ---
 
-## ⚙️ Dashboard 3: Operations Dashboard
+## 🚀 Project Outcome
 
-![Operations Dashboard](Operations.png)
-
-### Operational Insights
-
-- On-Time Performance Tracking.
-- Delayed Flight Analysis.
-- Cancellation Trend Analysis.
-- Delay Distribution by Airline.
-- Flight Distribution by City.
-- Cancellation Reason Breakdown.
-- Flight Status Monitoring.
-
----
-
-## 🚀 Technologies Used
-
-| Technology | Purpose |
-|------------|----------|
-| Power BI | Dashboard Development |
-| Power Query | Data Transformation |
-| DAX | Business Calculations |
-| Star Schema | Data Modeling |
-| Excel / CSV | Data Source |
-
----
-
-## 📌 Key Achievements
-
-- Built a complete analytical solution from raw data to executive dashboards.
-- Designed an optimized Star Schema data model.
-- Developed reusable DAX measures for operational KPIs.
-- Created interactive dashboards for performance monitoring and decision support.
-- Transformed over 1 million flight records into actionable business insights.
-
----
-
-## 📬 Author
-
-**Areej Fathy**
-
-- GitHub: https://github.com/areejfathy17
-- LinkedIn: (Add Your LinkedIn Profile)
+This dashboard transforms raw operational flight data into actionable insights, enabling stakeholders to monitor performance, identify operational bottlenecks, and improve decision-making through interactive analytics.
