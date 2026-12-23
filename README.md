@@ -1,125 +1,49 @@
-# ✈️ Airline Operations & Flight Performance Dashboard
+# Airline Operations & Flight Performance Dashboard (Power BI)
 
-![Dashboard Preview](Operations.png)
+Interactive Power BI report on **1.04M+ US flight records**: how many flights left on time, who was delayed, and why flights were cancelled.
 
-Developed an interactive Power BI solution to analyze **1.04M+ flight records** across **322 airports** and **14 airlines**. Built a dimensional data model using a **Star Schema** design, performed ETL and data transformation using **Power Query**, and created advanced **DAX measures** to monitor operational performance and flight reliability.
+| 1.04M+ | 14 | 322 | 56% / 40% / 4% |
+|:---:|:---:|:---:|:---:|
+| flight records | airlines | airports | on time / delayed / cancelled |
 
-The solution provides insights into airline performance, airport activity, delay patterns, cancellation trends, and on-time performance through interactive dashboards and dynamic filtering capabilities.
+![Operations page](Operations.png)
 
----
+## What the data shows
 
-## 📊 Key Business Metrics
+- **Weather causes most cancellations:** about 28K of 41K cancelled flights (70%).
+- **Late-arriving aircraft are the largest delay cause:** 5.2M delay minutes, against 3.1M for the air system and 0.8M for weather.
+- **Southwest has the most delayed flights (99K).** It also flies the most (221K), so compare airlines by delay rate and not by count.
+- **Chicago and Atlanta are the busiest cities,** with 68K and 67K flights.
 
-- **1.04M+ Flights Analyzed**
-- **322 Airports**
-- **14 Airlines**
-- **56% On-Time Flights**
-- **40% Delayed Flights**
-- **4% Cancelled Flights**
+## Report pages
 
----
+| Page | Answers |
+|---|---|
+| **Flight Overview** | Where and with whom do people fly? Map by city, flights by airline, filters for airline and city |
+| **Operations** | How many flights were on time, delayed or cancelled, by city, airline, reason and weekday? |
+| **On-time Performance** | How do delays change by month, and what causes them? |
 
-## 🎯 Business Objectives
+Two extra tooltip pages show airport and flight details on hover.
 
-- Monitor overall flight operations performance.
-- Analyze delay and cancellation patterns.
-- Evaluate airline operational efficiency.
-- Identify high-traffic airports and cities.
-- Track on-time performance KPIs.
-- Support data-driven operational decisions.
+![Flight Overview](<Flight _Overview.png>)
+![On-time Performance](<On-time Performance.png>)
 
----
+## Data model
 
-## 🛠️ Tools & Technologies
+Star schema: `flights` as the fact table, with `airlines`, `airports`, `cancellation_codes` and `Date` as dimensions. Measures sit in their own table: total flights, on-time, delayed and cancelled counts, and the percentage of each.
 
-- **Power BI**
-- **Power Query**
-- **DAX**
-- **Star Schema Data Modeling**
-- **Data Visualization**
-- **KPI Analysis**
+![Data model](Model.png)
 
----
+## Data and scope
 
-## 📂 Dataset
+Historical US airline operations data covering **1 January to 10 March 2015**. It is not a full year, so the report does not support seasonal conclusions.
 
-The dataset contains historical U.S. airline operations data including:
+## Tools
 
-- Flight schedules
-- Arrival & departure times
-- Delay information
-- Cancellation records
-- Airlines information
-- Airports information
+Power BI Desktop · Power Query · DAX · star schema modeling · Esri map visual
 
----
+## Files
 
-## 🏗️ Data Model
-
-The solution was built using a Star Schema model consisting of:
-
-### Fact Table
-- Flights
-
-### Dimension Tables
-- Airlines
-- Airports
-- Date
-- Cancellation Codes
-
-### DAX Measures
-- On-Time Flights
-- Delayed Flights
-- Cancelled Flights
-- Delay Percentage
-- Cancellation Percentage
-- Performance KPIs
-
-![Data Model](https://github.com/areejfathy17/Airline-Operations-Flight-Performance-Dashboard-Power-BI/blob/main/Model.png)
-
----
-
-## 📈 Dashboard Pages
-
-### Flight Overview
-
-Provides a high-level overview of flight operations, including:
-
-- Total Flights
-- Total Airports
-- Total Airlines
-- Flights by City
-- Flights by Airline
-- Interactive geographic analysis
-
-![Flight Overview](https://github.com/areejfathy17/Airline-Operations-Flight-Performance-Dashboard-Power-BI/blob/main/Flight%20_Overview.png)
-
----
-
-### On-Time Performance Analysis
-
-Analyzes operational efficiency and flight punctuality through:
-
-- On-Time vs Delayed Trends
-- Arrival vs Departure Analysis
-- Delay Category Breakdown
-- Monthly Performance Tracking
-- Delay Root Cause Analysis
-
-![On-Time Performance](https://github.com/areejfathy17/Airline-Operations-Flight-Performance-Dashboard-Power-BI/blob/main/On-time%20Performance.png)
-
----
-
-## 📌 Key Insights
-
-- Delay rates represent a significant portion of total flights.
-- Certain airlines contribute disproportionately to delays.
-- Weather and operational factors are major cancellation drivers.
-- Flight activity is concentrated around major airport hubs.
-- Performance trends vary significantly across airlines and locations.
-
----
-
-## 🚀 Project Outcome
-
-This dashboard transforms raw operational flight data into actionable insights, enabling stakeholders to monitor performance, identify operational bottlenecks, and improve decision-making through interactive analytics.
+- `Final_Airline.pbix`: the full report, open it in Power BI Desktop
+- `airlines.xlsx`: airline lookup table
+- Four screenshots
